@@ -22,7 +22,7 @@ All your data stays **on your machine**, fully private, fully accessible — no 
 ## ✨ Key Benefits
 
 * ✅ **Three-click workflow**: Capture → Search → Share
-* 🔐 **Privacy-first**: Local storage only. No tracking or telemetry.
+* 🔐 **Privacy-first**: Local storage only. No tracking or user telemetry collected.
 * ⚡ **Fast and responsive**: Built with performance in mind
 * 🔌 **Extensible**: Supports customizable discovery plugins and integrations
 * 🧰 **Perfect for**: OSINT professionals, journalists, researchers, analysts, and privacy-conscious users
@@ -33,8 +33,9 @@ All your data stays **on your machine**, fully private, fully accessible — no 
 
 This manual will guide you through everything you need to know to get the most out of Your Rapport:
 
-* **[Installation & Setup](https://chatgpt.com/c/683c2731-2428-8004-aca9-32ccba5f7791#)**
+* **[Installation & Setup](https://github.com/yooper/your-rapport/wiki/Installation-&-Setup)**
 * **Capturing Web Content**
+* **Setting Up Automations**
 * **Working with Collections**
 * **Using Keyword Selectors**
 * **Discovery Plugins & Enrichment**
