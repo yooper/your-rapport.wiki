@@ -1,5 +1,5 @@
 🧩 Step 1: Install the Extension
-1. Visit the Your Rapport Chrome Extension page.
+1. Visit the Your Rapport Chrome Extension page, https://chromewebstore.google.com/detail/your-rapport/clkaalonjdkliiaadkgodlfbiipidjmn
 2. Click Add to Chrome.
 3. Confirm installation when prompted.
 
@@ -11,6 +11,7 @@ Your Rapport requires minimal permissions:
 
 1. Access to tabs (for screenshot capture)
 2. Access to storage (to save your data locally)
+3. Access to page capture (to save full copies of a web page)
 
 These are only used when needed — no unnecessary data is collected.
 
