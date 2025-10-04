@@ -1,7 +1,9 @@
 
-# 🧭 Welcome to the *Your Rapport* User Manual
+# Welcome to the *Your Rapport* User Manual
 
-**Your Rapport** is a powerful, privacy-focused Chrome Extension that empowers you to **capture**, **search**, and **organize** online content with ease. Whether you're conducting OSINT investigations, researching articles, or simply trying to remember something you saw online, Your Rapport gives you the tools to preserve and access the information you care about.
+**Your Rapport** is your own search engine built into your browser, that lets you rapidly search through your collection of digital media. Your Rapport is a privacy-focused Chrome Extension that empowers you to **collect**, **search**, and **organize** online content with ease. Whether you're conducting researching articles, archiving digital memories, or simply trying to remember something you saw online, Your Rapport gives you the tools to preserve and access the information you care about without a dependency on an external Software as a Service. 
+
+
 
 ---
 
@@ -9,9 +11,9 @@
 
 Your Rapport is a **local-first, no-tracking, no-login** Chrome Extension designed to help you:
 
-* 📸 **Capture** full-page screenshots, even those with infinite scrolling
+* 📸 **Collect** full-page screenshots, even those with infinite scrolling
 * 🧠 **Extract text** from web pages for instant search and indexing
-* 📚 **Organize** captured data into searchable collections
+* 📚 **Organize** captured data into searchable collections using tags
 * 🎯 **Scan for keywords** and selectors on active web pages
 * 🔗 **Enrich** findings with OSINT discovery plugins
 
@@ -21,11 +23,11 @@ All your data stays **on your machine**, fully private, fully accessible — no 
 
 ## ✨ Key Benefits
 
-* ✅ **Three-click workflow**: Capture → Search → Share
+* ✅ **Three-click workflow**: Collect → Search → Share
 * 🔐 **Privacy-first**: Local storage only. No tracking or telemetry.
 * ⚡ **Fast and responsive**: Built with performance in mind
 * 🔌 **Extensible**: Supports customizable discovery plugins and integrations
-* 🧰 **Perfect for**: OSINT professionals, journalists, researchers, analysts, and privacy-conscious users
+* 🧰 **Perfect for**: Digital enthusiasts, OSINT professionals, journalists, researchers, analysts, and privacy-conscious users
 
 ---
 
@@ -33,8 +35,8 @@ All your data stays **on your machine**, fully private, fully accessible — no 
 
 This manual will guide you through everything you need to know to get the most out of Your Rapport:
 
-* **[Installation & Setup](https://chatgpt.com/c/683c2731-2428-8004-aca9-32ccba5f7791#)**
-* **Capturing Web Content**
+* **[Installation & Setup](Installation-&-Setup)**
+* **[Supported Collection Types](supported-collection-types)**
 * **Working with Collections**
 * **Using Keyword Selectors**
 * **Discovery Plugins & Enrichment**
