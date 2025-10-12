@@ -33,13 +33,13 @@ All your data stays **on your machine**, fully private, fully accessible — no 
 
 This manual will guide you through everything you need to know to get the most out of Your Rapport:
 
-* **[Installation & Setup](https://github.com/yooper/your-rapport/wiki/Installation-&-Setup)**
+* **[Installation & Setup](Installation-&-Setup)**
 * **Capturing Web Content**
 * **Setting Up Automations**
 * **Working with Collections**
 * **Using Keyword Selectors**
 * **Annotating your Collection with Tags**
-* **Discovery Plugins & Enrichment**
+* **[Discovery Plugins](discovery-plugins-tutorial)**
 * **Exporting & Sharing Captures**
 * **Advanced Settings & Tips**
 
