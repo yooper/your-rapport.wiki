@@ -1,7 +1,7 @@
 
 # 🧭 Welcome to the *Your Rapport* User Manual
 
-**Your Rapport** is a powerful, privacy-focused Chrome Extension that empowers you to **capture**, **search**, and **organize** online content with ease. Whether you're conducting OSINT investigations, researching articles, or simply trying to remember something you saw online, Your Rapport gives you the tools to preserve and access the information you care about.
+**Your Rapport** is a powerful, privacy-focused Chrome Extension that empowers you to **collect**, **search**, and **organize** online content with ease. Whether you're conducting OSINT investigations, researching articles, or simply trying to remember something you saw online, Your Rapport gives you the tools to preserve and access the information you care about.
 
 ---
 
@@ -9,11 +9,11 @@
 
 Your Rapport is a **local-first, no-tracking, no-login** Chrome Extension designed to help you:
 
-* 📸 **Capture** full-page screenshots, even those with infinite scrolling or deep copy a web page
-* 🧠 **Extract text** from web pages for instant search and indexing
-* 📚 **Organize** captured data into searchable collections
-* 🎯 **Scan for keywords** and selectors on active web pages
-* 🔗 **Enrich** findings with OSINT discovery plugins
+* 📸 **Collect** multiple screenshots that can be selectively merged or deep saves that include the full text, html, and mhtml. 
+* 🧠 **Extract text** from screenshots, deep saves, and web pages for instant search and indexing
+* 📚 **Organize** collected data can be tagged with custom labels for better categorization and search.
+* 🎯 **Scan your Collection** using selectors such as keywords, addresses, usernames, email addresses. 
+* 🔗 **Expand** your options by using our "Discovery Plugins" feature, that increases the search space of your research by utilizing selectors
 
 All your data stays **on your machine**, fully private, fully accessible — no cloud accounts or external storage required.
 
