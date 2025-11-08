@@ -19,5 +19,8 @@ This page explains why and how to use API keys in Discovery Plugins so they can 
 * At runtime, Your Rapport renders the plugin using Mustache with a configuration object (per user/environment).
 * The result is a concrete request (URL, headers, body) with no secrets baked into the plugin file.
 
+##### Mustache
+[Mustache](https://www.google.com/search?q=Mustache+render+tutorial)is a robust templating library that provides a lot of utility. 
+
 
 
