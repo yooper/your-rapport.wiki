@@ -35,13 +35,14 @@ This manual will guide you through everything you need to know to get the most o
 
 * **[Installation & Setup](Installation-&-Setup)**
 * **[Collecting Web Content](collecting-web-content)**
-* **Setting Up Automations**
-* **Working with Collections**
-* **Using Keyword Selectors**
-* **Annotating your Collection with Tags**
+* **[Setting Up Automations](setting-up-automations)**
+* **[Working with Your Collections](working-with-your-collections)**
+* **[Using Keyword Selectors](using-keyword-selectors)**
+* **[Annotating your Collection with Tags](annotating-your-collection-with-tags**
 * **[Discovery Plugins](discovery-plugins-tutorial)**
-* **Exporting & Sharing Captures**
-* **Advanced Settings & Tips**
+* **[Exporting & Sharing Your Collection](exporting-and-sharing-your-collection)**
+* **[Importing a Collection](import-a-collection)**
+* **[Advanced Settings & Tips](advanced-settings-and-tips)**
 
 ---
 
