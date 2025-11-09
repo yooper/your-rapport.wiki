@@ -8,6 +8,7 @@ This guide gets you productive on the **Search Dashboard** in a few minutes. It 
 
 * From any tab: press **Ctrl + Shift + X** to open the Your Rapport dashboard.
 * Or click the extension and select "Dashboard"
+* Or click the Your Rapport icon in the top right when using Your Rapport and select the menu item "Dashboard"
 
 **Pin the extension for quick access if desired**
 
@@ -35,119 +36,21 @@ Use this annotated layout as a reference.
 <img width="1000" alt="options when rapports are selected" src="https://github.com/user-attachments/assets/8496e556-98ff-4503-a2fb-0494a7b33f4b" />
 
 
+### A SINGLE YOUR RAPPORT ROW
+
+* **A -- Checkbox:** Clicking the checkbox changes the available tab actions. It enables a single selected option to be applied to all the selected records.
+* **B -- Thumbnail:**: Clicking on the thumbnail opens up a dialog where you can download the screenshot to your desktop, by clicking the cloud icon in the top left of the dialog. 
+* **C -- Data Integrity Attributes:** Click on the icon opens up a table with information about the screen capture. These elements are tracked because they provide some assurances when it comes to the truthiness of your collected item. 
+* **D — Full Metadata:** Clicking on this icon will give you even more information that was recorded when the digital asset was collected. This goes above and beyond what most other collection extensions retain for information at collection time. 
+* **E — Artifacts:** Artifacts are additional data that was stored at the time of collection. When doing "deep saves" one of the artifacts retained is an mhtml file. Future improvements call for storing the raw text, html, and javascript files as artifacts. When a foreground or background *Discovery Plugin* is run for a collected item, its response is saved as an artifact of the original item. TODO.. link to Artifacts UI
+* **F -- Url:** Click on the icon to copy the URL into your clipboard or click on the link to open the URL in a new tab.
+* **G -- Title:** Click on the icon to copy the Title into your clipboard, this make it easier to search for web content that is using the same title
+* **H -- Notes:** Click on the icon to open a small dialog where you can enter notes. When searching your collection, your notes are searched as well. 
+* **I -- Add Tags:** Click on the icon to open the add tags dialog. 
+* **J -- Tag Chips:** Click on a chip for the tag's dialog to open. This will provide access to any "Discovery Plugins" that are of `plugin type` tag. 
+* **K -- Add Selector:**
+* **L -- Selector Chips:** Click on a chip for the selector's dialog to open. This will provide access to any "Discovery Plugins" that match the found selectors in the document. 
+* **M -- Domain Chips:** Click on a chip for the domain's dialog to open. This will provide access to any "Discovery Plugins" that are of `plugin type` domain. 
+* **N -- Content Chip:** 
 
 
-### A SINGLE RAPPORT ROW
-
-* **C — Selector chips**: Click a keyword/selector to filter to items that contain it.
-* **D — Results grid**: Title, timestamp, source URL, and artifact badges.
-* **E — Preview panel**: Hover or open a record to view image/MHTML previews.
-* **F — Batch actions**: Export JSON, print, tag, or delete selected.
-
-
-**Screenshot (annotated):**
-
-```html
-<p><img src="PUT-URL-OF-SEARCH-DASHBOARD-ANNOTATED" width="1000" alt="Search Dashboard — Key Areas"></p>
-```
-
----
-
-## 3) Quick search patterns
-
-### A) Keyword search
-
-Type a natural phrase (e.g., `"bike for sale"`) to match text extracted from screenshots and deep saves.
-
-**Screenshot (query in place):**
-
-```html
-<p><img src="PUT-URL-OF-SEARCH-KEYWORD-EXAMPLE" width="900" alt="Keyword search example"></p>
-```
-
-### B) Filter by tag(s)
-
-Use the Tag filter to narrow to a case or topic. Useful for separating workstreams.
-
-**Screenshot (tag filter open):**
-
-```html
-<p><img src="PUT-URL-OF-TAG-FILTER" width="900" alt="Filter by tags"></p>
-```
-
-### C) Use selectors (emails, phones, usernames, etc.)
-
-Click a selector chip or type into the selector field to show records that contain that pattern.
-
-**Screenshot (selector filter):**
-
-```html
-<p><img src="PUT-URL-OF-SELECTOR-FILTER" width="900" alt="Filter by selector"></p>
-```
-
-### D) Date range & artifact type
-
-For time‑boxed research, constrain the date window and pick artifacts (Screenshots vs Deep Copy/MHTML).
-
-**Screenshot (date & type filters):**
-
-```html
-<p><img src="PUT-URL-OF-DATE-AND-TYPE-FILTERS" width="900" alt="Date range and artifact type filters"></p>
-```
-
----
-
-## 4) Reviewing a record
-
-Click any row to open the **Record Detail** view.
-
-* **Artifacts**: View single or multi‑screenshot captures; open the **Deep Copy (MHTML)** if available.
-* **Source metadata**: URL, timestamps, hash, and system info for integrity checks.
-* **Tags & notes**: Add tags or a short note that explains context.
-
-**Screenshot (record detail):**
-
-```html
-<p><img src="PUT-URL-OF-RECORD-DETAIL" width="1000" alt="Record detail with artifacts and metadata"></p>
-```
-
----
-
-## 5) Exporting & printing
-
-Select one or many results and use **Export JSON** to share a portable evidence bundle. Use **Print** to generate a quick PDF that includes the screenshot and key metadata.
-
-**Screenshot (batch actions):**
-
-```html
-<p><img src="PUT-URL-OF-BATCH-ACTIONS" width="900" alt="Batch actions: export, print, tag, delete"></p>
-```
-
----
-
-## 6) Pro tips for precision
-
-* **Search → Filter → Verify**: Start broad, then apply tag/date/selector filters, and open the record to confirm.
-* **Name & tag immediately**: During review, add tags/notes so future searches are effortless.
-* **Pair layout + source**: Keep both **Screenshots** (visual context) and **Deep Copy/MHTML** (text/source) for defensibility.
-* **Retina‑ready screenshots**: Export images at ~2× the embed width (e.g., export 2000px, embed width 1000).
-
----
-
-## 7) Troubleshooting
-
-* **I don’t see expected results**: Try a simpler term; remove filters; confirm the text exists in the artifact (some images may have limited OCR on very low‑contrast text).
-* **Images look blurry**: Re‑capture at a larger browser window, or export the screenshots at **~2000px** width before embedding.
-* **Distortion on the wiki**: Ensure the HTML sets only `width` (no fixed `height`).
-
----
-
-## Copy‑paste image helper
-
-Use this snippet for every image you add to the wiki:
-
-```html
-<p><img src="PUT-IMAGE-URL" width="1000" alt="Describe what the image shows"></p>
-```
-
-Change `width` to **900** for dialogs or **320** for tall, narrow context menus.
