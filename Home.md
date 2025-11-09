@@ -21,7 +21,7 @@ All your data stays **on your machine**, fully private, fully accessible — no 
 
 ## ✨ Key Benefits
 
-* ✅ **Three-click workflow**: Capture → Search → Share
+* ✅ **Three-click workflow**: Collect → Search → Share
 * 🔐 **Privacy-first**: Local storage only. No tracking or user telemetry collected.
 * ⚡ **Fast and responsive**: Built with performance in mind
 * 🔌 **Extensible**: Supports customizable discovery plugins and integrations
@@ -34,7 +34,7 @@ All your data stays **on your machine**, fully private, fully accessible — no 
 This manual will guide you through everything you need to know to get the most out of Your Rapport:
 
 * **[Installation & Setup](Installation-&-Setup)**
-* **Capturing Web Content**
+* **[Collecting Web Content](collecting-web-content)**
 * **Setting Up Automations**
 * **Working with Collections**
 * **Using Keyword Selectors**
