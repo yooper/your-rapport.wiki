@@ -1,5 +1,55 @@
-* [0.9.0]
-  * Improved search performance.
-  * Last Collected time for a given URL shows up in the extension's popup.
-* [0.8.0]
-  * Improved bulk automation robustness 
+
+---
+
+# Change Log
+
+
+## 0.14.0 — 2025-10-10
+
+* **Image merging** for combining multiple screenshots into a single, continuous image. 
+
+## 0.13.0 — 2025-10-08
+
+* **Automation debugging** improvements (added API page; single-automation returns; release-ready fixes). 
+
+## 0.12.0 — 2025-10-06
+
+* **Single image collect**: quick one-shot capture flow added. 
+
+## 0.11.0 — 2025-10-04
+
+* **MHTML (deep copy) capture**: save an MHTML alongside screenshots.
+* Delete MHTML artifact when a record is removed.
+* UI improvements; proxy URL/link detection; search fix on deep save; temporarily disabled “find selector” hotkeys; ongoing bulk-automation fixes. 
+
+## 0.10.0 — 2025-09-23
+
+* **TypeScript conversion** (core port + tagging confirmed working). 
+
+## 0.9.0 — 2025-07-24
+
+* **Improved search performance.**
+* **“Last Collected”** time now shows in the extension pop-up. 
+
+## 0.8.0 — 2025-07-08
+
+* **Bulk automation robustness** improvements and better handling of unavailable sites.
+
+### Earlier patch releases (for completeness)
+
+* **0.7.2 — 2025-06-07**
+  Small fixes: package list visibility, “built-with” domain lookup; 
+* **0.7.1 — 2025-06-02**
+  Added more domain plugins; raised automation limit to **100 screenshots per automation**. 
+* **0.7.0 — 2025-05-31**
+  Bulk & single-collect automation working; autoscroll restored; many bug fixes and UI cleanups. [1])
+
+---
+
+## Paste-this into the wiki
+
+Replace the page body of **Change Log** with the Markdown above. If you want, I can also generate a compact “Latest highlights” box for the top of your wiki sidebar (e.g., “0.14.0: Image merging; 0.11.0: MHTML deep copy”).
+
+[1]: https://github.com/yooper/your-rapport/tags "Tags · yooper/your-rapport · GitHub"
+[2]: https://github.com/yooper/your-rapport/releases "Releases · yooper/your-rapport · GitHub"
+[3]: https://github.com/yooper/your-rapport/wiki/Change-Log "Change Log · yooper/your-rapport Wiki · GitHub"
