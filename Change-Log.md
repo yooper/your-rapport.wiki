@@ -3,6 +3,14 @@
 
 # Change Log
 
+## 0.15.1 — 2025-11-24
+
+* **Discovery Plugin** you can now create, edit, and share discovery plugins
+* **Discovery Plugin** now supports background, foreground runners and utilizing API keys
+* **Automation** was rebuilt using a scheduler vs previous event driven architecture. It is now more robust.
+* **Quick Scan** fixed bug with quick scan that looks at the current page for selectors.
+* **Improved Search Engine** implemented a better tokenization algorithm for searching through the screenshots.
+* **Improved Integration** improved integration with "Who Am I" chrome extension for doing user name enumeration.
 
 ## 0.14.0 — 2025-10-10
 
