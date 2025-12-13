@@ -3,6 +3,14 @@
 
 # Change Log
 
+## 0.15.2 — 2025-12-13
+* Remapped Short Cut keys to the following:
+  * Alt+S collects a single screenshot and deep copy which is an mhtml file
+  * Alt+A autoscroll and collect multiple screenshots, or stop the autoscroll.
+  * Alt+X opens up the dashboard where you can search, print, share, or delete your collection.
+  * Alt+Q quick scan the web page for selectors and show the counts on the extension pin.
+
+
 ## 0.15.1 — 2025-11-24
 
 * **Discovery Plugin** you can now create, edit, and share discovery plugins
