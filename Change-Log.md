@@ -61,11 +61,3 @@
   Bulk & single-collect automation working; autoscroll restored; many bug fixes and UI cleanups. [1])
 
 ---
-
-## Paste-this into the wiki
-
-Replace the page body of **Change Log** with the Markdown above. If you want, I can also generate a compact “Latest highlights” box for the top of your wiki sidebar (e.g., “0.14.0: Image merging; 0.11.0: MHTML deep copy”).
-
-[1]: https://github.com/yooper/your-rapport/tags "Tags · yooper/your-rapport · GitHub"
-[2]: https://github.com/yooper/your-rapport/releases "Releases · yooper/your-rapport · GitHub"
-[3]: https://github.com/yooper/your-rapport/wiki/Change-Log "Change Log · yooper/your-rapport Wiki · GitHub"
