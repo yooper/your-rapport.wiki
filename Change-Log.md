@@ -2,6 +2,17 @@
 ---
 
 # Change Log
+## 0.16.0 — 2025-12-13
+* User subscription and authentication work
+* Removed manually installing packages and now auto install packages
+* Rapports are now stored in indexeddb
+* Fixed numerous bugs
+* Text search works smoothly at +1,200 auto collects
+* Fixed bug with persisting configuration values
+* Introduced cache mechanism for installing packages
+* There are over +140 packages that are installed for improving search space
+* Fixed bug with reloading the rapports on the search page
+* A new option for outputting collected rapports / text data in a format that is easy for AI systems to process is available 
 
 ## 0.15.2 — 2025-12-13
 * Remapped Short Cut keys to the following:
