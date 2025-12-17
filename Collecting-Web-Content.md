@@ -16,7 +16,7 @@
 
 * Extensions like **Who Am I** can **call into Your Rapport**—from a found profile, click the embedded button and Your Rapport will capture the target page immediately.
 
-### 5) Pre-capture triage with Quick Scan
+### 4) Pre-capture triage with Quick Scan
 
 * `Alt+Z` performs a **selector/keyword scan** of the current page and shows counts on the pin, helping you decide whether to capture right now. 
 
