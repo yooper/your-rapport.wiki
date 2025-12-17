@@ -2,7 +2,7 @@
 ---
 
 # Change Log
-## 0.16.0 — 2025-12-13
+## 0.16.0 — 2025-12-16
 * User subscription and authentication work
 * Removed manually installing packages and now auto install packages
 * Rapports are now stored in indexeddb
