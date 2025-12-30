@@ -4,7 +4,7 @@
 # Change Log
 ## 0.17.0 — 2025-12-30
 * Fixed duplicating data bug
-* Added Pro Feature - Sync to Disk
+* Added Pro Feature - Sync to Local Vault
 * Improved MHTML algorithm
 * Fixed bug when importing a single record
 * Improved Discovery Plugin sync algorithm
