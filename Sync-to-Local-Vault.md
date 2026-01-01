@@ -1,0 +1,5 @@
+Sync to local vault is a pro feature that will saves copies of your collections to Chrome's Download directory. When a extension is removed or updated it can cause instability with the persisted data. To turn on the "Sync to Local Vault" feature, you will need a subscription to "Your Rapport". A subscription can be purchased here, https://buy.stripe.com/4gM5kDbRcgWW8d7gLedAk00
+
+After you have a subscription follow the directions for logging in, see this guide [guide](log-into-your-rapport).
+
+Once logged in, go to the **Configurations** section of the app and select the "Sync (Pro)" item. From there you can adjust settings for the "Sync to Local Vault." Turn on the feature by Clicking the "Enable Background Sync" toggle. Once the feature is on, it will auto save to your local hard drive every time you add a new item to your collection, or update an item in your collection. 
