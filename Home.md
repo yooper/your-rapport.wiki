@@ -43,6 +43,8 @@ This manual will guide you through everything you need to know to get the most o
 * **[Exporting & Sharing Your Collection](exporting-and-sharing-your-collection)**
 * **[Importing a Collection](import-a-collection)**
 * **[Advanced Settings & Tips](advanced-settings-and-tips)**
+* **[Quick Scan](quick-scan-your-rapport)**
+
 
 ---
 
