@@ -5,5 +5,5 @@ Step 1: Install the Extension
 
 The extension icon will appear in your browser’s toolbar once installed. When you click on the Your Rapport's icon a list of options will appear for collecting web pages or interacting with your collection. 
 
-<img width="615" height="438" alt="image" src="https://github.com/user-attachments/assets/a6513aa5-9243-4b60-9f3f-e539210afbe8" />
+<img width="614" height="437" alt="image" src="https://github.com/user-attachments/assets/be20fd40-92af-4776-bbf3-657f2144bf04" />
 
