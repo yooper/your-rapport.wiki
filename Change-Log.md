@@ -2,7 +2,7 @@
 ---
 
 # Change Log
-## 0.10.0 — 2026-01-05
+## 0.19.0 — 2026-01-05
 * Alt+Q now opens the side panel with a variety of metrics pulled from the page
 * initial data extraction algorithms functioning
 * more improvements to data extraction
