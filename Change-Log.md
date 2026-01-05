@@ -2,6 +2,21 @@
 ---
 
 # Change Log
+## 0.10.0 — 2026-01-05
+* Alt+Q now opens the side panel with a variety of metrics pulled from the page
+* initial data extraction algorithms functioning
+* more improvements to data extraction
+* close side panel when collecting data
+* sync icon reflects when sync is on
+* fixed issue with non-urls opening in side panel
+* queuing the url works in the slide panel
+* create new tab works
+* working on refactor of data attributes with mustache and discovery plugins
+* added more static field mappings for discovery plugins
+* fixing bug with event type in discovery plugins
+* update event handling code
+* automations now support deep save
+
 ## 0.17.0 — 2025-12-30
 * Fixed duplicating data bug
 * Added Pro Feature - Sync to Local Vault
