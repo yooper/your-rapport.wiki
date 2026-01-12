@@ -1,5 +1,7 @@
 
 ---
+## 0.20.0 — 2026-01-12
+* Scheduled Automations using a crontab syntax now available
 
 # Change Log
 ## 0.19.0 — 2026-01-05
