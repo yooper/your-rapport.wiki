@@ -1,5 +1,15 @@
 
 ---
+## 0.21.0 — 2026-01-20
+* Improved scheduled automations algorithm
+* Add Change Detection algorithms:
+  * Detect Image Change
+  * Detect Selectors Change / Appear
+  * Detect Text Change
+* Added context menu item for monitoring user specified links
+* Added integration call for Who Am I to setup monitoring
+
+
 ## 0.20.0 — 2026-01-12
 * Scheduled Automations using a crontab syntax now available
 
