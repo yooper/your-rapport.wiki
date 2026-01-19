@@ -1,4 +1,5 @@
-
+# Change Log
+# Change Log
 ---
 ## 0.21.0 — 2026-01-20
 * Improved scheduled automations algorithm
@@ -13,7 +14,6 @@
 ## 0.20.0 — 2026-01-12
 * Scheduled Automations using a crontab syntax now available
 
-# Change Log
 ## 0.19.0 — 2026-01-05
 * Alt+Q now opens the side panel with a variety of metrics pulled from the page
 * initial data extraction algorithms functioning
