@@ -1,5 +1,3 @@
-# Change Log
-# Change Log
 ---
 ## 0.21.0 — 2026-01-20
 * Improved scheduled automations algorithm
