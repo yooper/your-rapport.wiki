@@ -2,7 +2,7 @@ Automation is the process of taking a task that must be repeated many times and 
 
 
 # Bulk Automation
-The process of opening many web sites and either doing a deep save or an auto collect. 
+The process of opening many web sites and either doing a deep save or an auto collect. Here is a guide for bulk automation, https://github.com/yooper/your-rapport/wiki/Setting-Up-And-Running-Automations
 
 
 # Scheduled Automation 
