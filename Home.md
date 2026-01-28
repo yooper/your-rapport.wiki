@@ -14,6 +14,8 @@ Your Rapport is a **local-first, no-tracking, no-login** Chrome Extension design
 * **Organize** collected data can be tagged with custom labels for better categorization and search.
 * **Scan your Collection** using selectors such as keywords, addresses, usernames, email addresses. 
 * **Expand** your options by using our "Discovery Plugins" feature, that increases the search space of your research by utilizing selectors
+* **Monitor** setup scheduled automations for opening web pages and checking if new content exists or old content has been removed.
+
 
 All your data stays **on your machine**, fully private, fully accessible — no cloud accounts or external storage required.
 
