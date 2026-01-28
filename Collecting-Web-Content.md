@@ -18,7 +18,7 @@
 
 ### 4) Pre-capture triage with Quick Scan
 
-* `Alt+Z` performs a **selector/keyword scan** of the current page and shows counts on the pin, helping you decide whether to capture right now. 
+* `Alt+Q` scans the current web page for links, usernames, image links and aggregates their counts into a sub panel, for review.
 
 ---
 
