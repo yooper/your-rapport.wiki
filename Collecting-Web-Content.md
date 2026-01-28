@@ -27,7 +27,7 @@
 * **Need proof-of-layout/thread context?**
   Right-click Autoscroll or `Alt+A` for multi-screenshot continuity. 
 * **Need a verifiable page copy (HTML + assets)?**
-  `Ctrl+Shift+S` (screenshot **+** MHTML). 
+  `Alt+S` (screenshot **+** MHTML). 
 * **Have dozens/hundreds of URLs to collect?**
   Use **Bulk Automation** (paste list or right-click-add). 
 * **Working from another OSINT tool like "Who Am I"?**
