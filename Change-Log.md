@@ -7,6 +7,19 @@
   * Detect Text Change
 * Added context menu item for monitoring user specified links
 * Added integration call for Who Am I to setup monitoring
+* multiple file uploads supported when authenticated
+* partial fix for bulk automation failing
+* fixed issue with restarting automated job
+* Converted mhtml to html to improve viewability of artifacts
+* mhtml to html on the fly added
+* fixing render issues 
+* added hash to attachment data structure
+* removed unused file
+* removed more dead code
+* fixed deep save issue when using the context menu
+* working on improving badge updates
+* add timestamp to debug statement
+* timestamp the last time the scheduled automation ran
 
 
 ## 0.20.0 — 2026-01-12
