@@ -1,5 +1,5 @@
 ---
-## 0.21.0 — Unreleased
+## 0.22.0 — Unreleased
 * Improved scheduled automations algorithm
 * Add Change Detection algorithms:
   * Detect Image Change
