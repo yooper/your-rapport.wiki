@@ -1,5 +1,12 @@
 ---
-## 0.22.0 — Unreleased
+## 0.24.0 - 2026-02-02
+* Removed Editor tooling 
+
+
+## 0.23.0 — 2026-01-25
+* Re-worked scheduling algorithm
+
+## 0.22.0 — 2026-01-16
 * Improved scheduled automations algorithm
 * Add Change Detection algorithms:
   * Detect Image Change
