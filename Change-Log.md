@@ -1,7 +1,11 @@
 ---
+## 0.25.0 - Unreleased
+* Add multiple tags to multiple records on the dashboard page
+* Making UI colors consistent
+
+
 ## 0.24.0 - 2026-02-04
 * Removed Editor tooling 
-
 
 ## 0.23.0 — 2026-01-25
 * Re-worked scheduling algorithm
