@@ -1,4 +1,29 @@
 ---
+## 0.28.0 - Unreleased
+* working on fixing multiple saves
+
+## 0.27.0 - 2026-03-2
+* remove excessive setIcon calls
+
+* pageinfo scripting works
+
+* automation blocked pages now get a tag
+
+* adding more debug and error handling
+
+* fix spinner color
+
+* add remote debug support to content script logging
+
+* bulk automation shows reason for failure
+
+* add logic to auto refresh bulk automation page
+
+* fix user log out error
+
+* added deep-save tag automatically to captures
+
+
 ## 0.26.0 - 2026-02-16
 * Add multiple tags to multiple records on the dashboard page
 * Making UI colors consistent
