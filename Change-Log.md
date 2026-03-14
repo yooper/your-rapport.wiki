@@ -1,8 +1,14 @@
 ---
-## 0.28.0 - Unreleased
+## 0.30.0 - 2026-03-12
+* improved integration within "who am i" chrome extension
+
+## 0.29.0 - 2026-03-08
+* significantly improved bulk and scheduled automation algorithms
+
+## 0.28.0 - 2026-03-08
 * working on fixing multiple saves
 
-## 0.27.0 - 2026-03-2
+## 0.27.0 - 2026-03-02
 * remove excessive setIcon calls
 
 * pageinfo scripting works
