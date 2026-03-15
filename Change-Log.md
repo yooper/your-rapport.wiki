@@ -1,4 +1,7 @@
 ---
+## 0.31.0 - Unreleased
+* fixes quick scan not working
+
 ## 0.30.0 - 2026-03-12
 * improved integration within "who am i" chrome extension
 
