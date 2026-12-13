@@ -1,5 +1,5 @@
 ---
-## 0.32.0 - Unreleased
+## 0.32.0 - 2026-12-14
 * (experimental) Add case management including selecting an active case for captures.
 * (experimental) Add "Capture All" for comments and replies across Facebook, YouTube, Reddit, TikTok, X, Instagram, LinkedIn, Telegram, and Discord.
 * (experimental) Expand comment threads and handle scrolling within nested or modal containers.
@@ -7,7 +7,7 @@
 * Stop active capture when a shortcut is pressed or the extension popup opens.
 
 ---
-## 0.31.0 - Unreleased
+## 0.31.0 - 2026-03-14
 * fixes quick scan not working
 
 ## 0.30.0 - 2026-03-12
