@@ -1,5 +1,5 @@
 ---
-0.32.0 - Unreleased
+## 0.32.0 - Unreleased
 * (experimental) Add case management including selecting an active case for captures.
 * (experimental) Add "Capture All" for comments and replies across Facebook, YouTube, Reddit, TikTok, X, Instagram, LinkedIn, Telegram, and Discord.
 * (experimental) Expand comment threads and handle scrolling within nested or modal containers.
